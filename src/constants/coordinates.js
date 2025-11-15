@@ -1,0 +1,11 @@
+const COORDINATE_LIMITS = {
+  MIN_LATITUDE: -90,
+  MAX_LATITUDE: 90,
+  MIN_LONGITUDE: -180,
+  MAX_LONGITUDE: 180
+};
+
+module.exports = {
+  COORDINATE_LIMITS
+};
+
